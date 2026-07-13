@@ -1,0 +1,8 @@
+body {
+    background: radial-gradient(circle at 10% 20%, rgba(13, 27, 42, 1) 0%, rgba(5, 10, 20, 1) 90%);
+    color: #ffffff; /* Texto branco por padrão */
+    font-family: 'Inter', sans-serif; /* Uma fonte moderna parecida com a da imagem */
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}

@@ -1,0 +1,57 @@
+.bg-container {
+  position: relative; 
+  width: 100%;
+  min-height: 100vh;
+  background-color: #0b131a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.bg-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/assets/fundo.png'); 
+  background-size: cover;       
+  background-position: center;   
+  background-repeat: no-repeat;
+  opacity: 0.4;
+  z-index: 1; 
+}
+
+.hero-section {
+  position: relative;
+  z-index: 2;                  
+  text-align: center;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  color: #ffffff;
+  font-family: 'Poppins', 'Inter', sans-serif;
+  font-size: 2.8rem;    
+  font-weight: 800;      
+  letter-spacing: 1px;  
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.text-cyan {
+  color: #2ce5d3;
+}
+
+.hero-subtitle {
+  color: #a0aec0;        
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 650px;
+  margin: 0 auto;
+}
